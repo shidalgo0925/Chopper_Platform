@@ -1,0 +1,2 @@
+# Librerías básicas que ya están instaladas en el sistema
+# Flask, SQLAlchemy, Werkzeug ya están disponibles

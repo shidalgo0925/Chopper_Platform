@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Código QR - {{ product.name }}</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .qr-container {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .qr-icon {
+            font-size: 4rem;
+            color: #667eea;
+            margin-bottom: 2rem;
+        }
+
+        .qr-title {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .qr-description {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .qr-placeholder {
+            background: #f8f9fa;
+            border: 2px dashed #e9ecef;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .qr-placeholder i {
+            font-size: 3rem;
+            color: #ccc;
+            margin-bottom: 1rem;
+        }
+
+        .product-link {
+            background: #e8f0ff;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            word-break: break-all;
+        }
+
+        .product-link h4 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .product-link a:hover {
+            text-decoration: underline;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            margin: 0.5rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #333;
+            border: 2px solid #e9ecef;
+        }
+
+        .btn-secondary:hover {
+            background: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <div class="qr-container">
+        <div class="qr-icon">
+            <i class="fas fa-qrcode"></i>
+        </div>
+
+        <h1 class="qr-title">Código QR del Producto</h1>
+        <p class="qr-description">Escanea este código para acceder directamente al producto</p>
+
+        <div class="qr-placeholder">
+            <i class="fas fa-qrcode"></i>
+            <p>QR Code se generará aquí</p>
+            <small>(Funcionalidad en desarrollo)</small>
+        </div>
+
+        <div class="product-link">
+            <h4>Enlace del Producto:</h4>
+            <a href="{{ product_url }}" target="_blank">{{ product_url }}</a>
+        </div>
+
+        <div>
+            <a href="{{ product_url }}" class="btn btn-primary" target="_blank">
+                <i class="fas fa-eye"></i> Ver Producto
+            </a>
+            <a href="/" class="btn btn-secondary">
+                <i class="fas fa-home"></i> Volver al Inicio
+            </a>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
